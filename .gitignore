@@ -1,0 +1,28 @@
+# Build directories
+jcef_build/
+out/
+bin/
+
+# CEF Binaries (Too large for GitHub)
+third_party/cef/cef_binary_*/
+
+# IDE files
+.vs/
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# CMake files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install/
+
+# Java
+*.class
+*.jar
+
+# OS files
+Thumbs.db
+.DS_Store
